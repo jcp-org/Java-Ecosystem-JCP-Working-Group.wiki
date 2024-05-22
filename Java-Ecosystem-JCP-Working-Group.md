@@ -7,4 +7,4 @@ This working group was formed following the discussions in the JCP Executive Com
 * March 12, 2024: Kick-off meeting
 * April 16, 2024: Heard experience of projects EMT4J and Dataframe
 [JDK_Migration_Alibaba.pdf](https://github.com/jcp-org/Java-Ecosystem-JCP-Working-Group/files/15338784/JDK_Migration_Alibaba.pdf)
-* May 7, 2024: IntelliJ
+* June 18, 2024: IntelliJ
