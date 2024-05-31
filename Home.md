@@ -1,1 +1,13 @@
-Welcome to the Java-Ecosystem-JCP-Working-Group wiki!
+This is the wiki for the "Java Ecosystem" working group in the Java Community Process Executive Committee.
+
+GOAL: Educate and increase awareness around Java ecosystem third party tools and libraries to increase adoption of modern release processes by third partly tool and library maintainers. 
+
+This working group was formed following the discussions in the JCP Executive Committee:
+[https://jcp.org/aboutJava/communityprocess/ec-public/materials/2023-04-12/JCP_Java_SE_Update_April_2023.pdf](https://jcp.org/aboutJava/communityprocess/ec-public/materials/2023-04-12/JCP_Java_SE_Update_April_2023.pdf)
+
+## MEETINGS
+* March 12, 2024: Kick-off meeting
+* April 16, 2024: Heard experience of projects EMT4J and Dataframe
+[JDK_Migration_Alibaba.pdf](https://github.com/jcp-org/Java-Ecosystem-JCP-Working-Group/files/15338784/JDK_Migration_Alibaba.pdf)
+* June 18, 2024: IntelliJ
+
