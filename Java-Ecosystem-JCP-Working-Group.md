@@ -1,5 +1,7 @@
 This is the wiki for the "Java Ecosystem" working group in the Java Community Process Executive Committee.
 
+GOAL: Educate and increase awareness around Java ecosystem third party tools and libraries to increase adoption of modern release processes by third partly tool and library maintainers. 
+
 This working group was formed following the discussions in the JCP Executive Committee:
 [https://jcp.org/aboutJava/communityprocess/ec-public/materials/2023-04-12/JCP_Java_SE_Update_April_2023.pdf](https://jcp.org/aboutJava/communityprocess/ec-public/materials/2023-04-12/JCP_Java_SE_Update_April_2023.pdf)
 
