@@ -6,6 +6,7 @@ This working group was formed following the discussions in the JCP Executive Com
 [https://jcp.org/aboutJava/communityprocess/ec-public/materials/2023-04-12/JCP_Java_SE_Update_April_2023.pdf](https://jcp.org/aboutJava/communityprocess/ec-public/materials/2023-04-12/JCP_Java_SE_Update_April_2023.pdf)
 
 ## MEETINGS
+* November 26, 2024: [Java Ecosystem discussion and Working Group update](https://github.com/user-attachments/files/18033380/jcp_2024_10_16_java_ecosystem_wg_ec.pdf), [JEP14: Tip & Tail](https://openjdk.org/jeps/14)
 * October 28, 2024: [JUnit](https://github.com/junit-team/junit5/wiki/JUnit-Java-Baselines)
 * July 9, 2024: Eclipse Collections [SurvivingEclipseCollections.pdf](https://jcp.org/aboutJava/communityprocess/ec-public/materials/2024-08-13/SurvivingEclipseCollections.pdf)
 * June 18, 2024: IntelliJ [JCP-EC-WG-Newer-Java-versions-and-IntelliJ-IDEA.pdf](https://github.com/user-attachments/files/16167103/JCP-EC-WG-Newer-Java-versions-and-IntelliJ-IDEA.pdf)
