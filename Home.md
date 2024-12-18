@@ -7,7 +7,7 @@ This working group was formed following the discussions in the JCP Executive Com
 
 ## MEETINGS
 * December 17, 2024: [Gradle Tip & Tail Feedback](https://github.com/user-attachments/files/18189428/2024-12-17_JEP-14_Tip-and-Tail_Feedback.pdf), 
-[Jenkins Tip and Tail.pdf](https://github.com/user-attachments/files/18189462/Jenkins_.Tip.and.Tail.pdf)
+[Jenkins Tip and Tail](https://github.com/user-attachments/files/18189462/Jenkins_.Tip.and.Tail.pdf)
 * November 26, 2024: [Java Ecosystem discussion and Working Group update](https://github.com/user-attachments/files/18033380/jcp_2024_10_16_java_ecosystem_wg_ec.pdf), [JEP14: Tip & Tail](https://openjdk.org/jeps/14)
 * October 28, 2024: [JUnit](https://github.com/junit-team/junit5/wiki/JUnit-Java-Baselines)
 * July 9, 2024: Eclipse Collections [SurvivingEclipseCollections.pdf](https://jcp.org/aboutJava/communityprocess/ec-public/materials/2024-08-13/SurvivingEclipseCollections.pdf)
