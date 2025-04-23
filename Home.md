@@ -6,6 +6,7 @@ This working group was formed following the discussions in the JCP Executive Com
 [https://jcp.org/aboutJava/communityprocess/ec-public/materials/2023-04-12/JCP_Java_SE_Update_April_2023.pdf](https://jcp.org/aboutJava/communityprocess/ec-public/materials/2023-04-12/JCP_Java_SE_Update_April_2023.pdf)
 
 ## MEETINGS
+* February 11, 2025: [What's New in JavaDoc?](https://github.com/user-attachments/files/19876618/JavaDoc-whats-new-2.pdf), [Spring Release Model](https://github.com/user-attachments/files/19876620/Spring_release_model.pdf)
 * December 17, 2024: [Gradle Tip & Tail Feedback](https://github.com/user-attachments/files/18189428/2024-12-17_JEP-14_Tip-and-Tail_Feedback.pdf), 
 [Jenkins Tip and Tail](https://github.com/user-attachments/files/18189462/Jenkins_.Tip.and.Tail.pdf)
 * November 26, 2024: [Java Ecosystem discussion and Working Group update](https://github.com/user-attachments/files/18033380/jcp_2024_10_16_java_ecosystem_wg_ec.pdf), [JEP14: Tip & Tail](https://openjdk.org/jeps/14)
