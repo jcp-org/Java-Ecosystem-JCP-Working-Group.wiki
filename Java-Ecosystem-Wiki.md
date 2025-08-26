@@ -26,18 +26,21 @@ This working group was formed following JCP EC discussions:
 
 ## Overview
 
-The working group convenes maintainers, build tool authors, IDE vendors, CI/CD platforms, and library/framework teams to:
-- Share migration experiences and pain points (e.g., baselining on recent LTS/STS).
-- Coordinate on guidance for **JPMS**, **preview/incubator features**, **Javadoc**, **bytecode levels**, and **CI matrices**.
-- Amplify patterns that reduce lag between JDK releases and ecosystem readiness.
+The **Java Ecosystem Working Group** is an initiative of the **Java Community Process (JCP) Executive Committee**.  
+Its purpose is to **highlight and support the open-source projects, tools, and communities that make Java so impactful**.
 
-> **You can help**: propose a topic, share a war story, or bring a concrete “blocker” for live triage.
+We aim to:
+- Showcase contributions from key projects across the ecosystem (build tools, frameworks, libraries, IDEs, CI/CD).  
+- Provide a space for **collaboration, shared resources, and cross-project discussions**.  
+- Identify and address challenges around adopting **new Java versions** and modern release practices.  
+- Support not only developers, but also **educators, students, and end-users** who rely on a thriving Java ecosystem.  
+
+> Whether you maintain a project, contribute to tools, or simply want to help improve adoption of modern Java,  
+> we welcome your **ideas, feedback, and participation**.
 
 ---
 
 ## Meetings
-
-> **Tip:** Expand each month for agenda, links, and takeaways.
 
 ### 2025
 
@@ -124,28 +127,9 @@ The working group convenes maintainers, build tool authors, IDE vendors, CI/CD p
 
 ---
 
-## How to join / present
+## How to join / participate 
 
-1. **Attend**: Join our monthly calls (posted on the JCP channels and WG invites).  
-2. **Propose a topic**: Open an issue titled `Proposal: <topic>` with 3 bullets: _Problem → Why now → Desired outcome_.  
-3. **Share materials**: Link slides, repos, or migration notes; PRs welcome to add links below.  
-4. **Lightning talks** (5–10 min) encouraged for concrete compatibility snags.
-
-**Presenter checklist** (copy/paste):
-- [ ] Title, speaker(s), affiliation  
-- [ ] Problem statement (1–2 slides)  
-- [ ] Current state / blockers (evidence, repros)  
-- [ ] Proposed guidance or asks for the WG  
-- [ ] Links: docs, issues, PRs, CI configs
-
----
-
-## Resources
-
-- JEP 14: Tip & Tail — <https://openjdk.org/jeps/14>  
-- JCP EC public materials — <https://jcp.org/aboutJava/communityprocess/ec-public/>  
-- JUnit Java baselines — <https://github.com/junit-team/junit5/wiki/JUnit-Java-Baselines>  
-- (Add more: Gradle, Maven enforcer rules, IntelliJ platform notes, EMT4J, etc.)
+1. **Attend**: The group meets monthly via Zoom and also hosts **in-person gatherings** at events like **Devoxx Belgium, FOSDEM, and JavaOne**.  
 
 ---
 
