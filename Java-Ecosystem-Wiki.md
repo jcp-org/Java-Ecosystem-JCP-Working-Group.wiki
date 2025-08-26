@@ -2,37 +2,25 @@
 
 ![Status](https://img.shields.io/badge/status-active-brightgreen) ![Meeting cadence](https://img.shields.io/badge/meetings-monthly-blue) ![Focus](https://img.shields.io/badge/focus-ecosystem%20compatibility%20%26%20adoption-orange)
 
-> This is the wiki for the **"Java Ecosystem"** working group in the **Java Community Process Executive Committee**.
+> This is the wiki for the **"Java Ecosystem"** working group in the **Java Community Process**.
 
-**Goal.** Educate and increase awareness around Java ecosystem third-party tools and libraries to help maintainers adopt modern Java release processes and baselines.
+**Goal.** Educate and increase awareness around Java ecosystem third party tools and libraries to increase adoption of modern release processes by third party tool and library maintainers.
 
-Formed following JCP EC discussions:  
+This working group was formed following JCP EC discussions:  
 <https://jcp.org/aboutJava/communityprocess/ec-public/materials/2023-04-12/JCP_Java_SE_Update_April_2023.pdf>
 
 ---
 
 ## Quick navigation
 
-- ▶️ [Meetings (latest first)](#meetings)
-- 📅 [2025 meetings](#2025)
-- 📅 [2024 meetings](#2024)
+- [Overview](#overview)
+- ▶️ [Meetings](#meetings)
+  - 📅 [2025 meetings](#2025)
+  - 📅 [2024 meetings](#2024)
 - 🤝 [How to join / present](#how-to-join--present)
 - 📚 [Resources](#resources)
 - ❓ [FAQ](#faq)
 - 🧭 [Code of Conduct](#code-of-conduct)
-
----
-
-## Table of contents
-
-- [Overview](#overview)
-- [Meetings](#meetings)
-  - [2025](#2025)
-  - [2024](#2024)
-- [How to join / present](#how-to-join--present)
-- [Resources](#resources)
-- [FAQ](#faq)
-- [Code of Conduct](#code-of-conduct)
 
 ---
 
