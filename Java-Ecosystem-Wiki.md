@@ -2,8 +2,6 @@
 
 ![Status](https://img.shields.io/badge/status-active-brightgreen) ![Meeting cadence](https://img.shields.io/badge/meetings-monthly-blue) ![Focus](https://img.shields.io/badge/focus-ecosystem%20compatibility%20%26%20adoption-orange)
 
-> This is the wiki for the **"Java Ecosystem"** working group in the **Java Community Process**.
-
 **Goal.** Educate and increase awareness around Java ecosystem third party tools and libraries to increase adoption of modern release processes by third party tool and library maintainers.
 
 This working group was formed following JCP EC discussions:  
@@ -13,7 +11,7 @@ This working group was formed following JCP EC discussions:
 
 ## Quick navigation
 
-- [Overview](#overview)
+- 🌏 [Overview](#overview)
 - ▶️ [Meetings](#meetings)
   - 📅 [2025 meetings](#2025)
   - 📅 [2024 meetings](#2024)
@@ -137,17 +135,7 @@ We aim to:
 
 <details>
   <summary><strong>Who should join?</strong></summary>
-Maintainers of tools, libraries, frameworks, IDEs, CI/CD, and distributions; educators and community leaders who help drive adoption.
-</details>
-
-<details>
-  <summary><strong>What problems are “in scope”?</strong></summary>
-Anything that affects timely adoption of modern Java: supported bytecode levels, module system impacts, testing frameworks, doc tooling, release/CI policies, and migration guidance.
-</details>
-
-<details>
-  <summary><strong>How do we track outcomes?</strong></summary>
-We prefer concrete artifacts: published guidance, sample CI matrices, version-range policies, and links to issues/PRs moved forward as a result of the session.
+Maintainers of tools, libraries, frameworks, IDEs, CI/CD, and distributions; educators and community leaders who help drive adoption of the Java Ecosystem.
 </details>
 
 ---
