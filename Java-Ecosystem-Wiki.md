@@ -120,7 +120,7 @@ We aim to:
 
 ## 🤝 How to join / participate 
 
-1. **Attend**: The group meets monthly via Zoom and also hosts **in-person gatherings** at events like **Devoxx Belgium, FOSDEM, and JavaOne**.  
+**Attend**: The group meets monthly via Zoom and also hosts **in-person gatherings** at events like **Devoxx Belgium, FOSDEM, and JavaOne**.  
 
 ---
 
