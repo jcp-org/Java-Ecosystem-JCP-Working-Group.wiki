@@ -15,14 +15,12 @@ This working group was formed following JCP EC discussions:
 - ▶️ [Meetings](#meetings)
   - 📅 [2025 meetings](#2025)
   - 📅 [2024 meetings](#2024)
-- 🤝 [How to join / present](#how-to-join--present)
+- 🤝 [How to join](#how-to-join--present)
 - 📚 [Resources](#resources)
 - ❓ [FAQ](#faq)
-- 🧭 [Code of Conduct](#code-of-conduct)
-
 ---
 
-## Overview
+## 🌏 Overview
 
 The **Java Ecosystem Working Group** is an initiative of the **Java Community Process (JCP) Executive Committee**.  
 Its purpose is to **highlight and support the open-source projects, tools, and communities that make Java so impactful**.
@@ -38,7 +36,7 @@ We aim to:
 
 ---
 
-## Meetings
+## ▶️ Meetings
 
 ### 2025
 
@@ -47,7 +45,6 @@ We aim to:
 
 - **Topic:** JEP 14 “Tip & Tail” — source and target level alignment considerations for the ecosystem  
 - **Slides:** <https://jcp.org/aboutJava/communityprocess/ec-public/materials/2025-06-10/2025-06-10-Tip_and_Tail.pdf>  
-- **Tags:** language levels, compatibility, migration
 </details>
 
 <details>
@@ -56,7 +53,6 @@ We aim to:
 - **Slides:**  
   - What’s New in Javadoc? — <https://github.com/user-attachments/files/19876618/JavaDoc-whats-new-2.pdf>  
   - Spring Release Model — <https://github.com/user-attachments/files/19876620/Spring_release_model.pdf>
-- **Tags:** docs tooling, release cadence
 </details>
 
 <details>
@@ -64,8 +60,6 @@ We aim to:
 
 - **Topic:** Maven perspectives on modern Java baselines & plugin ecosystems  
 - **Speaker:** Robert Scholte  
-- **Notes/Links:** _add notes or attachment link here if available_
-- **Tags:** build tools, enforcer rules, plugin compatibility
 </details>
 
 <details>
@@ -84,7 +78,6 @@ We aim to:
 - **Slides:**  
   - Gradle Tip & Tail Feedback — <https://github.com/user-attachments/files/18189428/2024-12-17_JEP-14_Tip-and-Tail_Feedback.pdf>  
   - Jenkins Tip and Tail — <https://github.com/user-attachments/files/18189462/Jenkins_.Tip.and.Tail.pdf>  
-- **Tags:** build pipelines, CI matrices
 </details>
 
 <details>
@@ -125,13 +118,13 @@ We aim to:
 
 ---
 
-## How to join / participate 
+## 🤝 How to join / participate 
 
 1. **Attend**: The group meets monthly via Zoom and also hosts **in-person gatherings** at events like **Devoxx Belgium, FOSDEM, and JavaOne**.  
 
 ---
 
-## FAQ
+## ❓FAQ
 
 <details>
   <summary><strong>Who should join?</strong></summary>
