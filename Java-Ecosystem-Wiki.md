@@ -1,4 +1,4 @@
-# Java Ecosystem Working Group (JCP EC)
+# Java Ecosystem Working Group
 
 ![Status](https://img.shields.io/badge/status-active-brightgreen) ![Meeting cadence](https://img.shields.io/badge/meetings-monthly-blue) ![Focus](https://img.shields.io/badge/focus-ecosystem%20compatibility%20%26%20adoption-orange)
 
