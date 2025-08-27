@@ -7,7 +7,7 @@
 This working group was formed following JCP EC discussions:  
 <https://jcp.org/aboutJava/communityprocess/ec-public/materials/2023-04-12/JCP_Java_SE_Update_April_2023.pdf>
 
-** 📩Join Mailing List**: [groups.io](https://groups.io/g/JavaEcosystem) – Subscribe to receive information about upcoming events and updates.  
+**📩Join Mailing List**: [groups.io](https://groups.io/g/JavaEcosystem) – Subscribe to receive information about upcoming events and updates.  
 
 ---
 
