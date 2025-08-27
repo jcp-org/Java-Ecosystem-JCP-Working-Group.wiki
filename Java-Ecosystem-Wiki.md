@@ -7,6 +7,8 @@
 This working group was formed following JCP EC discussions:  
 <https://jcp.org/aboutJava/communityprocess/ec-public/materials/2023-04-12/JCP_Java_SE_Update_April_2023.pdf>
 
+**📩 Join Mailing List**: [groups.io](https://groups.io/g/JavaEcosystem) – Subscribe to receive information about upcoming events and updates.  
+
 ---
 
 ## Quick navigation
@@ -120,15 +122,15 @@ We aim to:
 
 ## 🤝 How to join / participate  
 
-**Join Mailing List**: [groups.io](https://groups.io/g/JavaEcosystem) – Subscribe to receive information about upcoming events and updates.  
+- 📩 **Join Mailing List**: [groups.io](https://groups.io/g/JavaEcosystem) – Subscribe to receive information about upcoming events and updates.  
 
-**Attend**: The group meets monthly via Zoom and also hosts **in-person gatherings** at events like **Devoxx Belgium, FOSDEM, and JavaOne**.  
+- 🎥 **Attend**: The group meets monthly via Zoom and also hosts **in-person gatherings** at events like **Devoxx Belgium, FOSDEM, and JavaOne**.  
 
-**Schedule**: Meetings are on **Tuesdays at 9 AM Pacific Time**, held via Zoom.  
+- 🗓️ **Schedule**: Meetings are on **Tuesdays at 9 AM Pacific Time**, held via Zoom.  
 
-**Invitations**: Sent out through [groups.io](https://groups.io/g/JavaEcosystem).  
+- ✉️ **Invitations**: Sent out through [groups.io](https://groups.io/g/JavaEcosystem).  
 
-**Next Meeting**: September 23.  
+- 📆 **Next Meeting**: September 23.  
 
 ## ❓FAQ
 
