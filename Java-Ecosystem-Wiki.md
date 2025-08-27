@@ -118,11 +118,17 @@ We aim to:
 
 ---
 
-## 🤝 How to join / participate 
+## 🤝 How to join / participate  
+
+**Join Mailing List**: [groups.io](https://groups.io/g/JavaEcosystem) – Subscribe to receive information about upcoming events and updates.  
 
 **Attend**: The group meets monthly via Zoom and also hosts **in-person gatherings** at events like **Devoxx Belgium, FOSDEM, and JavaOne**.  
 
----
+**Schedule**: Meetings are on **Tuesdays at 9 AM Pacific Time**, held via Zoom.  
+
+**Invitations**: Sent out through [groups.io](https://groups.io/g/JavaEcosystem).  
+
+**Next Meeting**: September 23.  
 
 ## ❓FAQ
 
