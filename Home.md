@@ -11,7 +11,7 @@ This working group was formed following JCP EC discussions:
 
 ---
 
-## Quick navigation
+## Quick Navigation
 
 - 🌏 [Overview](#overview)
 - ▶️ [Meetings](#meetings)
@@ -120,7 +120,7 @@ We aim to:
 
 ---
 
-## 🤝 How to join / participate  
+## 🤝 How to Join / Participate  
 
 - 📩 **Join Mailing List**: [groups.io](https://groups.io/g/JavaEcosystem) – Subscribe to receive information about upcoming events and updates.  
 
