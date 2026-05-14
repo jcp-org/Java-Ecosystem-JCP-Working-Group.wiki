@@ -1,1 +1,1 @@
-Join us at: https://groups.io/g/JavaEcosystem 
+Join us at: https://groups.io/g/JavaEcosystem
