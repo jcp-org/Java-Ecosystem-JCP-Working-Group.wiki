@@ -40,6 +40,12 @@ We aim to:
 
 ## ▶️ Meetings
 
+### 2026
+
+<details>
+  <summary><strong>February 17, 2026</strong> — Jackson</summary>
+</details>
+
 ### 2025
 
 <details>
