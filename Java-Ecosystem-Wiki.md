@@ -15,6 +15,7 @@ This working group was formed following JCP EC discussions:
 
 - 🌏 [Overview](#overview)
 - ▶️ [Meetings](#meetings)
+  - 📅 [2026 meetings](#2026)
   - 📅 [2025 meetings](#2025)
   - 📅 [2024 meetings](#2024)
 - 🤝 [How to join](#how-to-join--present)
