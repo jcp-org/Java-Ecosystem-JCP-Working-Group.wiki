@@ -43,6 +43,10 @@ We aim to:
 ### 2026
 
 <details>
+  <summary><strong>December 15, 2026</strong> - Update from David Smiley, maintainer for Apache Projects including Lucene and Solr.</summary>
+</details>
+
+<details>
   <summary><strong>February 17, 2026</strong> — Jackson</summary>
 </details>
 
