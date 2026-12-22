@@ -45,6 +45,9 @@ We aim to:
 
 <details>
   <summary><strong>December 15, 2026</strong> - Update from David Smiley, maintainer for Apache Projects including Lucene and Solr.</summary>
+Users being able to choose between the “8 stack” of libraries on JDK 8, the “21 stack” of libraries on JDK 21, etc, is the explicit vision for Tip & Tail. It means upgrading from one LTS to another; going from one “proven” stack to another “proven” stack.
+- **Slides:** [Tip & Tail presentation](https://github.com/user-attachments/files/36724015/2026-04-28-Tip-and-Tail.pdf)
+
 </details>
 
 <details>
